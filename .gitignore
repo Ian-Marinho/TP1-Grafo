@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+saida/
+
+# token do GitHub: nunca versionar
+.env
+
+# arquivos temporários da coleta
+dados/brutos/*.tmp
