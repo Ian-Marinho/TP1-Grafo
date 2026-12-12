@@ -23,7 +23,15 @@ Teoria de Grafos e Computabilidade · Prof. Gabriel Fonseca · 2026/2
 ## Requisitos
 
 - Python 3.10 ou superior
-- Nenhuma dependência externa (os testes usam `unittest`, da biblioteca padrão)
+- A biblioteca de grafos, a coleta, os algoritmos, o menu e os testes usam
+  apenas a biblioteca padrão do Python (os testes usam `unittest`).
+- `matplotlib` é necessário somente para gerar os gráficos
+  (`gerar_graficos.py`):
+  ```bash
+  pip install matplotlib
+  ```
+- [Gephi](https://gephi.org) (opcional) para abrir os arquivos `.gexf` e os
+  projetos `.gephi` das visualizações.
 
 ## Estrutura
 
@@ -52,11 +60,21 @@ tests/test_construcao.py     testes da construção dos grafos
 tests/test_algoritmos.py     testes unitários dos dois algoritmos
 construir_grafos.py          linha de comando da construção
 executar_analise.py          execução dos algoritmos nos quatro grafos
+menu.py                      aplicação de demonstração (menu interativo)
+
+validar_comunidades.py       estabilidade das comunidades com várias sementes
+avaliar_modularidade.py      modularidade das comunidades encontradas
+comparar_participacao.py     correlação entre PageRank e volume de participação
+gerar_graficos.py            gráficos dos resultados (usa matplotlib)
 
 dados/grafos/                grafos em GEXF e mapa índice -> login
 dados/brutos/                dados brutos (JSON Lines compactado) e estado.json
 dados/interacoes.json        interações prontas para montar os grafos
-dados/resultados/            resultados em CSV e grafos em GEXF
+dados/resultados/            resultados dos algoritmos em CSV e grafos em GEXF
+dados/validacao/             estabilidade, modularidade e correlações em CSV
+dados/figuras/               gráficos em PNG
+saidas/                      saídas de terminal registradas das execuções
+visualizacaoGephi/           imagens das redes e projetos do Gephi
 ```
 
 ## Como executar
@@ -68,6 +86,16 @@ python demo.py                 # demonstração; gera saida/demo_*.gexf
 python -m unittest -v          # testes
 python construir_grafos.py     # construção dos quatro grafos
 python executar_analise.py     # execução dos dois algoritmos
+python menu.py                 # aplicação de demonstração (menu interativo)
+```
+
+Validação dos resultados e gráficos, nesta ordem:
+
+```bash
+python validar_comunidades.py      # estabilidade das comunidades (10 sementes)
+python avaliar_modularidade.py     # modularidade das comunidades
+python comparar_participacao.py    # PageRank x volume de participação
+python gerar_graficos.py           # gráficos em dados/figuras (requer matplotlib)
 ```
 
 Para executar somente os testes dos algoritmos:
@@ -439,6 +467,47 @@ python -m unittest discover -s tests -p "test_algoritmos.py" -v
 Os seis testes foram aprovados e os dois algoritmos foram executados
 com sucesso nos quatro grafos construídos com os dados do AnyPS5.
 
+### Aplicação de demonstração
+
+Arquivo: `menu.py`.
+
+```bash
+python menu.py
+```
+
+Menu interativo de terminal que reúne todas as etapas da análise:
+
+| Opção | Ação |
+|---|---|
+| 1 | Carregar os dados coletados e construir os grafos (lista ou matriz) |
+| 2 | Exibir vértices, arestas, peso total e conectividade de cada grafo |
+| 3 | Executar o PageRank em um grafo escolhido |
+| 4 | Executar o Label Propagation em um grafo escolhido |
+| 5 | Consultar resultados (ranking e comunidades) |
+| 6 | Exportar resultados e grafos para o Gephi |
+| 7 | Executar a análise completa |
+| 0 | Sair |
+
+Um exemplo de execução está registrado em `saidas/resultado_menu.txt`.
+
+### Validação dos resultados
+
+Os resultados dos algoritmos foram avaliados com três scripts, que gravam
+seus resultados em `dados/validacao/`:
+
+- `validar_comunidades.py`: executa o Label Propagation com dez sementes
+  diferentes e registra o número de comunidades e o tamanho da maior delas,
+  para avaliar a estabilidade do resultado.
+- `avaliar_modularidade.py`: calcula a modularidade ponderada (implementação
+  própria) das comunidades encontradas em cada semente.
+- `comparar_participacao.py`: calcula as correlações de Pearson e Spearman
+  entre o PageRank e duas medidas de volume (número de aberturas e peso das
+  interações realizadas), para distinguir volume de participação de
+  importância estrutural.
+
+`gerar_graficos.py` lê esses arquivos e gera os gráficos de
+`dados/figuras/`. As saídas de terminal das execuções estão em `saidas/`.
+
 ### Resultados da execução
 
 | Grafo | Vértices | Ativos | Arestas | Peso total | Fracamente conexo |
@@ -465,3 +534,23 @@ Esses resultados representam a importância estrutural dos usuários
 na rede de interações durante o período analisado.
 A interpretação aprofundada dos resultados e a avaliação das
 comunidades fazem parte da análise do relatório final.
+
+## Visualizações
+
+As visualizações das redes foram feitas no Gephi e estão em
+`visualizacaoGephi/`, em PNG, com os respectivos projetos `.gephi`.
+
+Procedimento:
+
+1. Abrir o grafo de `dados/grafos/<rede>.gexf` como grafo dirigido.
+2. No Laboratório de dados, importar `dados/resultados/<rede>.csv` como
+   tabela de nós, anexando ao espaço de trabalho existente, para incluir as
+   colunas `pagerank` e `comunidade`.
+3. Tamanho e cor dos vértices proporcionais ao PageRank (ranking).
+4. Layout ForceAtlas 2 com evitar sobreposição, gravidade mais forte e
+   dimensionamento 10.
+5. Na visualização final: arestas em cinza com opacidade de 40%, espessura
+   reescalonada pelo peso e rótulos proporcionais ao tamanho do vértice.
+
+Os projetos `.gephi` guardam o layout e as configurações, e podem ser
+abertos para ajustar ou exportar novamente as imagens.
