@@ -5,7 +5,8 @@
   pública.
 - **Etapa 2:** coleta das interações do repositório
   [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) entre 01/10/2026 e
-  30/11/2026 (seção [Etapa 2](#etapa-2-coleta-dos-dados-do-github)).
+  30/11/2026 (seção [Etapa 2](#etapa-2-coleta-dos-dados-do-github)),
+  construção dos grafos e análise utilizando PageRank e Label Propagation.
 
 ## Requisitos
 
@@ -30,12 +31,20 @@ coleta/
   transformar.py             regras de modelagem: itens brutos -> interações
 tests/test_coleta.py         testes da coleta com a API simulada
 coletar.py                   linha de comando da coleta
-analise/construcao.py        monta os 4 grafos com a biblioteca e exporta
+
+analise/
+  construcao.py              monta os 4 grafos com a biblioteca e exporta
+  pagerank.py                ranking de importância dos usuários
+  label_propagation.py       identificação de comunidades de usuários
 tests/test_construcao.py     testes da construção dos grafos
+tests/test_algoritmos.py     testes unitários dos dois algoritmos
 construir_grafos.py          linha de comando da construção
+executar_analise.py          execução dos algoritmos nos quatro grafos
+
 dados/grafos/                grafos em GEXF e mapa índice -> login
 dados/brutos/                dados brutos (JSON Lines compactado) e estado.json
 dados/interacoes.json        interações prontas para montar os grafos
+dados/resultados/            resultados em CSV e grafos em GEXF
 ```
 
 ## Como executar
@@ -45,6 +54,14 @@ Na raiz do projeto:
 ```bash
 python demo.py                 # demonstração; gera saida/demo_*.gexf
 python -m unittest -v          # testes
+python construir_grafos.py     # construção dos quatro grafos
+python executar_analise.py     # execução dos dois algoritmos
+```
+
+Para executar somente os testes dos algoritmos:
+
+```bash
+python -m unittest discover -s tests -p "test_algoritmos.py" -v
 ```
 
 Os arquivos `.gexf` abrem diretamente no Gephi (File → Open), como grafo dirigido.
@@ -287,5 +304,152 @@ Quem só abriu issues ou PRs, sem interagir com ninguém, não vira vértice. As
 arestas são inseridas pela API da biblioteca: `addEdge` na primeira interação
 do par e `setEdgeWeight` para somar as seguintes.
 
-A matriz de adjacência ocupa memória proporcional a n². Com alguns milhares de
-usuários isso é viável, mas a lista é bem mais leve.
+A matriz de adjacência ocupa memória proporcional a n². Com alguns milhares
+de usuários isso é viável, mas a lista é bem mais leve.
+
+## Algoritmos de análise
+
+Foram implementados dois algoritmos da literatura utilizando a biblioteca
+de grafos desenvolvida na Etapa 1, sem o uso de NetworkX ou bibliotecas
+externas de grafos.
+
+### PageRank
+
+Arquivo: `analise/pagerank.py`.
+
+O PageRank ponderado identifica os usuários mais relevantes da rede,
+considerando a direção e os pesos das arestas, além da importância dos
+usuários que interagem com eles.
+
+Inicialmente, todos os vértices recebem a mesma pontuação. A importância
+é distribuída proporcionalmente aos pesos das arestas de saída, repetindo
+o processo até que as pontuações atinjam a convergência.
+
+Vértices sem arestas de saída com peso positivo têm sua importância
+redistribuída igualmente entre os demais vértices da rede, incluindo
+eles próprios.
+
+**Parâmetros:**
+
+- Fator de amortecimento: 0.85.
+- Tolerância de convergência: 1e-10.
+- Limite de iterações: 1000.
+
+O resultado representa a importância estrutural dos usuários dentro da
+rede, não necessariamente a quantidade de código produzido ou de
+contribuições realizadas.
+
+### Label Propagation
+
+Arquivo: `analise/label_propagation.py`.
+
+O algoritmo de propagação de rótulos ponderado identifica comunidades
+de usuários com base nas suas interações.
+
+Inicialmente, cada vértice recebe um rótulo próprio. Durante as iterações,
+os vértices passam a adotar os rótulos predominantes entre seus vizinhos,
+considerando os pesos das interações.
+
+Para a identificação das comunidades, é utilizada uma projeção não
+direcionada ponderada dos grafos.
+
+A implementação utiliza semente aleatória 42 para favorecer a
+reprodutibilidade dos resultados.
+
+### Execução da análise
+
+Arquivo: `executar_analise.py`.
+
+```bash
+python executar_analise.py
+```
+
+O programa carrega os dados coletados, constrói os quatro grafos e
+aplica os dois algoritmos em cada um deles:
+
+- Discussões;
+- Gerenciamento de issues;
+- Revisão e integração;
+- Consolidado.
+
+Para cada grafo, são apresentados:
+
+- Quantidade de vértices e vértices ativos;
+- Quantidade de arestas;
+- Peso total das arestas;
+- Conectividade fraca;
+- Quantidade de comunidades com vértices ativos;
+- Quantidade de vértices isolados;
+- Os dez usuários ativos com maior PageRank;
+- Comunidade de cada usuário apresentado.
+
+Não é necessário realizar novamente a coleta nem utilizar um token do
+GitHub, desde que o arquivo `dados/interacoes.json` esteja disponível.
+
+### Exportação dos resultados
+
+Os resultados são armazenados na pasta `dados/resultados/`:
+
+```
+dados/resultados/
+  discussoes.csv
+  discussoes.gexf
+  issues.csv
+  issues.gexf
+  revisao.csv
+  revisao.gexf
+  consolidado.csv
+  consolidado.gexf
+```
+
+Os arquivos CSV contêm os resultados dos algoritmos e os arquivos
+GEXF permitem a visualização dos grafos no Gephi.
+
+### Testes dos algoritmos
+
+Arquivo: `tests/test_algoritmos.py`.
+
+Foram implementados seis testes unitários para verificar:
+
+- Distribuição de importância do PageRank em um grafo cíclico;
+- Influência dos pesos das arestas no PageRank;
+- Identificação de comunidades;
+- Tratamento de vértices isolados;
+- Tratamento de pesos negativos;
+- Equivalência dos resultados entre matriz e lista de adjacência.
+
+Para executar os testes:
+
+```bash
+python -m unittest discover -s tests -p "test_algoritmos.py" -v
+```
+
+Os seis testes foram aprovados e os dois algoritmos foram executados
+com sucesso nos quatro grafos construídos com os dados do AnyPS5.
+
+### Resultados da execução
+
+| Grafo | Vértices | Ativos | Arestas | Peso total | Fracamente conexo |
+|---|---:|---:|---:|---:|---|
+| Discussões | 1770 | 1636 | 13424 | 104826 | Não |
+| Issues | 1770 | 359 | 431 | 3939 | Não |
+| Revisão | 1770 | 1431 | 5151 | 167306 | Não |
+| Consolidado | 1770 | 1770 | 16427 | 276071 | Sim |
+
+O Label Propagation identificou as seguintes comunidades:
+
+| Grafo | Comunidades ativas | Vértices isolados |
+|---|---:|---:|
+| Discussões | 9 | 134 |
+| Issues | 3 | 1411 |
+| Revisão | 2 | 339 |
+| Consolidado | 3 | 0 |
+
+No grafo consolidado, o usuário MarcZX10 apresentou a maior
+pontuação de PageRank (0.02452581), seguido por JJenkx
+(0.01293898) e MichonGoddijn231849 (0.01258831).
+
+Esses resultados representam a importância estrutural dos usuários
+na rede de interações durante o período analisado.
+A interpretação aprofundada dos resultados e a avaliação das
+comunidades fazem parte da análise do relatório final.
