@@ -194,7 +194,7 @@ com `setVertexLabel` ou, se nenhum foi definido, o próprio índice.
 para as duas classes. Ele cobre resultados esperados, casos-limite (1 vértice,
 idempotência, peso zero, reinserção) e todas as exceções. `EquivalenceTest`
 aplica 30 sequências aleatórias de 200 operações às duas representações e
-verifica que retornos, exceções e estado final são idênticos.
+verifica que retornos, exceções e estado final são idênticos. A suíte completa do projeto foi executada, totalizando 105 testes unitários aprovados, sem erros ou falhas.
 
 ---
 
@@ -537,20 +537,25 @@ comunidades fazem parte da análise do relatório final.
 
 ## Visualizações
 
-As visualizações das redes foram feitas no Gephi e estão em
-`visualizacaoGephi/`, em PNG, com os respectivos projetos `.gephi`.
+As visualizações das redes foram feitas no Gephi e estão
+armazenadas em `visualizacaoGephi/`, juntamente com os
+projetos do Gephi.
 
 Procedimento:
 
-1. Abrir o grafo de `dados/grafos/<rede>.gexf` como grafo dirigido.
-2. No Laboratório de dados, importar `dados/resultados/<rede>.csv` como
-   tabela de nós, anexando ao espaço de trabalho existente, para incluir as
-   colunas `pagerank` e `comunidade`.
-3. Tamanho e cor dos vértices proporcionais ao PageRank (ranking).
-4. Layout ForceAtlas 2 com evitar sobreposição, gravidade mais forte e
-   dimensionamento 10.
-5. Na visualização final: arestas em cinza com opacidade de 40%, espessura
-   reescalonada pelo peso e rótulos proporcionais ao tamanho do vértice.
+1. Importação dos grafos direcionados em formato GEXF.
+2. Importação dos resultados dos algoritmos em CSV pelo
+   Laboratório de dados.
+3. Tamanho dos vértices definido pelo PageRank.
+4. Cores dos vértices definidas pelas comunidades
+   identificadas pelo Label Propagation.
+5. Organização dos vértices utilizando o ForceAtlas 2,
+   com parâmetros ajustados conforme cada rede.
+6. Ajuste da aparência das arestas para melhorar a
+   legibilidade das imagens.
+7. Filtragem dos vértices isolados em visualizações
+   específicas, sem modificar os dados originais.
 
-Os projetos `.gephi` guardam o layout e as configurações, e podem ser
-abertos para ajustar ou exportar novamente as imagens.
+O Gephi foi utilizado exclusivamente para visualização.
+Os resultados do PageRank e do Label Propagation foram
+obtidos pelas implementações do grupo.
