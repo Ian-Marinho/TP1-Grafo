@@ -1,0 +1,63 @@
+grafo         vértices  ativos  arestas  peso total  conexo
+discussoes        1770    1636    13424      104826     não
+issues            1770     359      431        3939     não
+revisao           1770    1431     5151      167306     não
+consolidado       1770    1770    16427      276071     sim
+
+=== discussoes ===
+Comunidades com vértices ativos: 9; isolados: 134
+Top 10 ativos por PageRank:
+MarcZX10                       0.02471467 comunidade=116
+MichonGoddijn231849            0.01261794 comunidade=116
+JJenkx                         0.01261380 comunidade=116
+EagleBearerYS                  0.01149766 comunidade=116
+milescoviello                  0.01083720 comunidade=116
+LeandroLP23                    0.01021275 comunidade=116
+oneandonlydean                 0.00900989 comunidade=116
+xXPBSXx                        0.00848712 comunidade=116
+Celegans12                     0.00741230 comunidade=116
+akkadbakkad89                  0.00700851 comunidade=116
+
+=== issues ===
+Comunidades com vértices ativos: 3; isolados: 1411
+Top 10 ativos por PageRank:
+xXPBSXx                        0.00072151 comunidade=664
+hardBSDk                       0.00067271 comunidade=1180
+ccxp                           0.00067072 comunidade=748
+screamm                        0.00062016 comunidade=1180
+pushkarreddyy                  0.00061942 comunidade=1180
+rohankmr414                    0.00061794 comunidade=748
+ilan0098                       0.00061744 comunidade=748
+labba                          0.00061744 comunidade=748
+m113e55ml                      0.00061744 comunidade=748
+munadzaman                     0.00061744 comunidade=748
+
+=== revisao ===
+Comunidades com vértices ativos: 2; isolados: 339
+Top 10 ativos por PageRank:
+MarcZX10                       0.00317932 comunidade=282
+JJenkx                         0.00279252 comunidade=282
+DonRyuzaki                     0.00207570 comunidade=282
+tablefrogpillow                0.00204476 comunidade=282
+gurtgg                         0.00196322 comunidade=282
+milescoviello                  0.00195402 comunidade=282
+u-instinct11                   0.00193971 comunidade=282
+Kikoarl                        0.00191468 comunidade=282
+slopezjur                      0.00186012 comunidade=282
+xXPBSXx                        0.00161776 comunidade=282
+
+=== consolidado ===
+Comunidades com vértices ativos: 3; isolados: 0
+Top 10 ativos por PageRank:
+MarcZX10                       0.02452581 comunidade=1
+JJenkx                         0.01293898 comunidade=1
+MichonGoddijn231849            0.01258831 comunidade=1
+EagleBearerYS                  0.01206342 comunidade=1
+milescoviello                  0.01146915 comunidade=1
+LeandroLP23                    0.01004930 comunidade=1
+oneandonlydean                 0.00921899 comunidade=1
+xXPBSXx                        0.00833829 comunidade=1
+akkadbakkad89                  0.00756653 comunidade=1
+Celegans12                     0.00742690 comunidade=1
+
+Resultados em dados/resultados
