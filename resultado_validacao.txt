@@ -1,0 +1,50 @@
+
+=== DISCUSSOES ===
+Semente:   0 | Comunidades:   8 | Maior: 1619 | Concentracao: 98.96%
+Semente:   1 | Comunidades:   9 | Maior: 1616 | Concentracao: 98.78%
+Semente:   2 | Comunidades:   8 | Maior: 1619 | Concentracao: 98.96%
+Semente:   3 | Comunidades:   8 | Maior: 1618 | Concentracao: 98.90%
+Semente:   4 | Comunidades:   9 | Maior: 1616 | Concentracao: 98.78%
+Semente:   5 | Comunidades:   9 | Maior: 1617 | Concentracao: 98.84%
+Semente:  10 | Comunidades:   9 | Maior: 1618 | Concentracao: 98.90%
+Semente:  20 | Comunidades:   9 | Maior: 1616 | Concentracao: 98.78%
+Semente:  42 | Comunidades:   9 | Maior: 1617 | Concentracao: 98.84%
+Semente: 100 | Comunidades:   8 | Maior: 1619 | Concentracao: 98.96%
+
+=== ISSUES ===
+Semente:   0 | Comunidades:   2 | Maior:  353 | Concentracao: 98.33%
+Semente:   1 | Comunidades:   2 | Maior:  307 | Concentracao: 85.52%
+Semente:   2 | Comunidades:   3 | Maior:  304 | Concentracao: 84.68%
+Semente:   3 | Comunidades:   2 | Maior:  352 | Concentracao: 98.05%
+Semente:   4 | Comunidades:   3 | Maior:  299 | Concentracao: 83.29%
+Semente:   5 | Comunidades:   2 | Maior:  353 | Concentracao: 98.33%
+Semente:  10 | Comunidades:   3 | Maior:  299 | Concentracao: 83.29%
+Semente:  20 | Comunidades:   3 | Maior:  298 | Concentracao: 83.01%
+Semente:  42 | Comunidades:   3 | Maior:  301 | Concentracao: 83.84%
+Semente: 100 | Comunidades:   3 | Maior:  299 | Concentracao: 83.29%
+
+=== REVISAO ===
+Semente:   0 | Comunidades:   2 | Maior: 1429 | Concentracao: 99.86%
+Semente:   1 | Comunidades:   2 | Maior: 1429 | Concentracao: 99.86%
+Semente:   2 | Comunidades:   2 | Maior: 1429 | Concentracao: 99.86%
+Semente:   3 | Comunidades:   2 | Maior: 1429 | Concentracao: 99.86%
+Semente:   4 | Comunidades:   2 | Maior: 1429 | Concentracao: 99.86%
+Semente:   5 | Comunidades:   2 | Maior: 1429 | Concentracao: 99.86%
+Semente:  10 | Comunidades:   2 | Maior: 1429 | Concentracao: 99.86%
+Semente:  20 | Comunidades:   2 | Maior: 1429 | Concentracao: 99.86%
+Semente:  42 | Comunidades:   2 | Maior: 1429 | Concentracao: 99.86%
+Semente: 100 | Comunidades:   2 | Maior: 1429 | Concentracao: 99.86%
+
+=== CONSOLIDADO ===
+Semente:   0 | Comunidades:   3 | Maior: 1766 | Concentracao: 99.77%
+Semente:   1 | Comunidades:   3 | Maior: 1766 | Concentracao: 99.77%
+Semente:   2 | Comunidades:   3 | Maior: 1766 | Concentracao: 99.77%
+Semente:   3 | Comunidades:   3 | Maior: 1766 | Concentracao: 99.77%
+Semente:   4 | Comunidades:   2 | Maior: 1768 | Concentracao: 99.89%
+Semente:   5 | Comunidades:   3 | Maior: 1766 | Concentracao: 99.77%
+Semente:  10 | Comunidades:   3 | Maior: 1766 | Concentracao: 99.77%
+Semente:  20 | Comunidades:   3 | Maior: 1766 | Concentracao: 99.77%
+Semente:  42 | Comunidades:   3 | Maior: 1766 | Concentracao: 99.77%
+Semente: 100 | Comunidades:   3 | Maior: 1766 | Concentracao: 99.77%
+
+Resultados salvos em dados/validacao/estabilidade_comunidades.csv

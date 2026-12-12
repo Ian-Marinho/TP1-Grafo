@@ -1,0 +1,151 @@
+
+================================
+       TP GRAFOS - ANYPS5
+================================
+1. Carregar dados e construir grafos
+2. Exibir estatísticas dos grafos
+3. Executar PageRank
+4. Executar Label Propagation
+5. Consultar resultados
+6. Exportar resultados para o Gephi
+7. Executar análise completa
+0. Sair
+
+Escolha uma opção: Arquivo [dados/interacoes.json]: Representação [lista/matriz]: 
+Grafos carregados com sucesso!
+Usuários: 1770
+Interações: 91281
+
+================================
+       TP GRAFOS - ANYPS5
+================================
+1. Carregar dados e construir grafos
+2. Exibir estatísticas dos grafos
+3. Executar PageRank
+4. Executar Label Propagation
+5. Consultar resultados
+6. Exportar resultados para o Gephi
+7. Executar análise completa
+0. Sair
+
+Escolha uma opção: 
+Selecione o grafo:
+1. discussoes
+2. issues
+3. revisao
+4. consolidado
+0. Voltar
+Opção: 
+Top 10 usuários ativos por PageRank:
+ 1. MarcZX10                       0.02452581
+ 2. JJenkx                         0.01293898
+ 3. MichonGoddijn231849            0.01258831
+ 4. EagleBearerYS                  0.01206342
+ 5. milescoviello                  0.01146915
+ 6. LeandroLP23                    0.01004930
+ 7. oneandonlydean                 0.00921899
+ 8. xXPBSXx                        0.00833829
+ 9. akkadbakkad89                  0.00756653
+10. Celegans12                     0.00742690
+
+================================
+       TP GRAFOS - ANYPS5
+================================
+1. Carregar dados e construir grafos
+2. Exibir estatísticas dos grafos
+3. Executar PageRank
+4. Executar Label Propagation
+5. Consultar resultados
+6. Exportar resultados para o Gephi
+7. Executar análise completa
+0. Sair
+
+Escolha uma opção: 
+Selecione o grafo:
+1. discussoes
+2. issues
+3. revisao
+4. consolidado
+0. Voltar
+Opção: 
+Comunidades ativas: 3
+Vértices isolados: 0
+Comunidade 1: 1766 usuários ativos
+Comunidade 0: 2 usuários ativos
+Comunidade 2: 2 usuários ativos
+
+================================
+       TP GRAFOS - ANYPS5
+================================
+1. Carregar dados e construir grafos
+2. Exibir estatísticas dos grafos
+3. Executar PageRank
+4. Executar Label Propagation
+5. Consultar resultados
+6. Exportar resultados para o Gephi
+7. Executar análise completa
+0. Sair
+
+Escolha uma opção: 
+Selecione o grafo:
+1. discussoes
+2. issues
+3. revisao
+4. consolidado
+0. Voltar
+Opção: 
+Top 10 usuários ativos por PageRank:
+ 1. MarcZX10                       0.02452581
+ 2. JJenkx                         0.01293898
+ 3. MichonGoddijn231849            0.01258831
+ 4. EagleBearerYS                  0.01206342
+ 5. milescoviello                  0.01146915
+ 6. LeandroLP23                    0.01004930
+ 7. oneandonlydean                 0.00921899
+ 8. xXPBSXx                        0.00833829
+ 9. akkadbakkad89                  0.00756653
+10. Celegans12                     0.00742690
+
+Comunidades ativas: 3
+Vértices isolados: 0
+Comunidade 1: 1766 usuários ativos
+Comunidade 0: 2 usuários ativos
+Comunidade 2: 2 usuários ativos
+
+================================
+       TP GRAFOS - ANYPS5
+================================
+1. Carregar dados e construir grafos
+2. Exibir estatísticas dos grafos
+3. Executar PageRank
+4. Executar Label Propagation
+5. Consultar resultados
+6. Exportar resultados para o Gephi
+7. Executar análise completa
+0. Sair
+
+Escolha uma opção: Gerado: dados/resultados/discussoes.gexf
+Gerado: dados/resultados/issues.gexf
+Gerado: dados/resultados/revisao.gexf
+Gerado: dados/resultados/consolidado.gexf
+Gerado: dados/resultados/usuarios.csv
+discussoes: análise incompleta; CSV não atualizado.
+issues: análise incompleta; CSV não atualizado.
+revisao: análise incompleta; CSV não atualizado.
+Gerado: dados/resultados/consolidado.csv
+
+Arquivos exportados para dados/resultados
+
+================================
+       TP GRAFOS - ANYPS5
+================================
+1. Carregar dados e construir grafos
+2. Exibir estatísticas dos grafos
+3. Executar PageRank
+4. Executar Label Propagation
+5. Consultar resultados
+6. Exportar resultados para o Gephi
+7. Executar análise completa
+0. Sair
+
+Escolha uma opção: Programa encerrado.

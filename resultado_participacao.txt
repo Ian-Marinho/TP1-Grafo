@@ -1,0 +1,98 @@
+
+=== DISCUSSOES ===
+Usuarios ativos: 1636
+
+PageRank x aberturas
+Pearson:  0.734003
+Spearman: 0.727060
+
+PageRank x interacoes_ponderadas
+Pearson:  0.439851
+Spearman: 0.371346
+
+Top 10 usuarios por PageRank:
+Usuario                            PageRank  Aberturas   Peso saida
+MarcZX10                         0.02471467       1204         6604
+MichonGoddijn231849              0.01261794        135           14
+JJenkx                           0.01261380        639        10398
+EagleBearerYS                    0.01149766        184          770
+milescoviello                    0.01083720        648         1290
+LeandroLP23                      0.01021275        260          792
+oneandonlydean                   0.00900989        486        22300
+xXPBSXx                          0.00848712        786         1562
+Celegans12                       0.00741230        209          106
+akkadbakkad89                    0.00700851        132          362
+
+=== ISSUES ===
+Usuarios ativos: 359
+
+PageRank x aberturas
+Pearson:  0.376886
+Spearman: 0.427059
+
+PageRank x interacoes_ponderadas
+Pearson:  -0.007410
+Spearman: 0.004612
+
+Top 10 usuarios por PageRank:
+Usuario                            PageRank  Aberturas   Peso saida
+xXPBSXx                          0.00072151        786            0
+hardBSDk                         0.00067271          8            0
+ccxp                             0.00067072          1            0
+screamm                          0.00062016         82            0
+pushkarreddyy                    0.00061942        314            0
+rohankmr414                      0.00061794          2            0
+ilan0098                         0.00061744          1            0
+labba                            0.00061744          1            0
+m113e55ml                        0.00061744          1            0
+munadzaman                       0.00061744          1            0
+
+=== REVISAO ===
+Usuarios ativos: 1431
+
+PageRank x aberturas
+Pearson:  0.697678
+Spearman: 0.697235
+
+PageRank x interacoes_ponderadas
+Pearson:  0.293608
+Spearman: 0.143052
+
+Top 10 usuarios por PageRank:
+Usuario                            PageRank  Aberturas   Peso saida
+MarcZX10                         0.00317932       1204        39020
+JJenkx                           0.00279252        639          264
+DonRyuzaki                       0.00207570        238            0
+tablefrogpillow                  0.00204476         25            0
+gurtgg                           0.00196322        362           32
+milescoviello                    0.00195402        648          264
+u-instinct11                     0.00193971        141            0
+Kikoarl                          0.00191468        455            0
+slopezjur                        0.00186012         15            0
+xXPBSXx                          0.00161776        786            0
+
+=== CONSOLIDADO ===
+Usuarios ativos: 1770
+
+PageRank x aberturas
+Pearson:  0.758655
+Spearman: 0.778651
+
+PageRank x interacoes_ponderadas
+Pearson:  0.440617
+Spearman: 0.402177
+
+Top 10 usuarios por PageRank:
+Usuario                            PageRank  Aberturas   Peso saida
+MarcZX10                         0.02452581       1204        45624
+JJenkx                           0.01293898        639        10662
+MichonGoddijn231849              0.01258831        135           14
+EagleBearerYS                    0.01206342        184          770
+milescoviello                    0.01146915        648         1554
+LeandroLP23                      0.01004930        260          800
+oneandonlydean                   0.00921899        486        88597
+xXPBSXx                          0.00833829        786         1562
+akkadbakkad89                    0.00756653        132          362
+Celegans12                       0.00742690        209          106
+
+Resultados salvos em dados/validacao/correlacao_participacao.csv

@@ -1,0 +1,74 @@
+
+=== DISCUSSOES ===
+Semente:   0 | Modularidade: 0.01286415
+Semente:   1 | Modularidade: 0.01293870
+Semente:   2 | Modularidade: 0.01286393
+Semente:   3 | Modularidade: 0.01290121
+Semente:   4 | Modularidade: 0.01293870
+Semente:   5 | Modularidade: 0.01290142
+Semente:  10 | Modularidade: 0.01286414
+Semente:  20 | Modularidade: 0.01293870
+Semente:  42 | Modularidade: 0.01290142
+Semente: 100 | Modularidade: 0.01286415
+
+Resumo:
+Media: 0.01289765
+Minimo: 0.01286393
+Maximo: 0.01293870
+Desvio padrao: 0.00003099
+
+=== ISSUES ===
+Semente:   0 | Modularidade: 0.00907412
+Semente:   1 | Modularidade: 0.16552705
+Semente:   2 | Modularidade: 0.16711408
+Semente:   3 | Modularidade: 0.01057879
+Semente:   4 | Modularidade: 0.17143261
+Semente:   5 | Modularidade: 0.00907412
+Semente:  10 | Modularidade: 0.17378706
+Semente:  20 | Modularidade: 0.17456723
+Semente:  42 | Modularidade: 0.17064315
+Semente: 100 | Modularidade: 0.17107877
+
+Resumo:
+Media: 0.12228770
+Minimo: 0.00907412
+Maximo: 0.17456723
+Desvio padrao: 0.07383220
+
+=== REVISAO ===
+Semente:   0 | Modularidade: 0.00004781
+Semente:   1 | Modularidade: 0.00004781
+Semente:   2 | Modularidade: 0.00004781
+Semente:   3 | Modularidade: 0.00004781
+Semente:   4 | Modularidade: 0.00004781
+Semente:   5 | Modularidade: 0.00004781
+Semente:  10 | Modularidade: 0.00004781
+Semente:  20 | Modularidade: 0.00004781
+Semente:  42 | Modularidade: 0.00004781
+Semente: 100 | Modularidade: 0.00004781
+
+Resumo:
+Media: 0.00004781
+Minimo: 0.00004781
+Maximo: 0.00004781
+Desvio padrao: 0.00000000
+
+=== CONSOLIDADO ===
+Semente:   0 | Modularidade: 0.00002898
+Semente:   1 | Modularidade: 0.00002898
+Semente:   2 | Modularidade: 0.00002898
+Semente:   3 | Modularidade: 0.00002898
+Semente:   4 | Modularidade: 0.00001449
+Semente:   5 | Modularidade: 0.00002898
+Semente:  10 | Modularidade: 0.00002898
+Semente:  20 | Modularidade: 0.00002898
+Semente:  42 | Modularidade: 0.00002898
+Semente: 100 | Modularidade: 0.00002898
+
+Resumo:
+Media: 0.00002753
+Minimo: 0.00001449
+Maximo: 0.00002898
+Desvio padrao: 0.00000435
+
+Resultados salvos em dados/validacao/modularidade.csv
