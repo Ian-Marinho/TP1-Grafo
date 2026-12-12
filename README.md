@@ -1,5 +1,17 @@
 # TP Grafos 2026/2: biblioteca de grafos e rede de colaboração no GitHub
 
+**Pontifícia Universidade Católica de Minas Gerais**
+Teoria de Grafos e Computabilidade · Prof. Gabriel Fonseca · 2026/2
+
+## Integrantes
+
+| Nome | Responsabilidades |
+|---|---|
+| Diego Rodrigo Marinho Silva | Coleta e extração dos dados do GitHub |
+| Ian Vinicius Marinho Malta | Implementação dos algoritmos (PageRank e Label Propagation) sem bibliotecas prontas e visualizações |
+| João Alvaro Rodrigues Araujo | Redação do artigo |
+| João Gabriel de Melo Neves | Redação do artigo |
+
 - **Etapa 1:** biblioteca em Python puro (sem NetworkX ou similares) para
   grafos **simples e direcionados**, com duas representações e a mesma API
   pública.
